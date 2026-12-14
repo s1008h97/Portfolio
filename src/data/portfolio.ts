@@ -51,15 +51,25 @@ export const aboutText: L = {
   ko: "Android 앱 개발로 시작해 iOS, 웹, Supabase 기반 백엔드 개발까지 경험을 넓혀 왔습니다. 결제·교통 서비스를 기획하고 개발하며, 현장에서 안정적으로 사용할 수 있는 제품을 만드는 데 집중합니다.", en: "I started with Android apps and expanded into iOS, web and Supabase-based backend development. I plan and build payment and transportation services, focusing on reliable products for everyday use.",
 };
 
-export const aiWork: { title: L; summary: L; cases: L[] } = {
+export const aiWork: { title: L; summary: L; cases: { label: L; text: L }[] } = {
   title: { ko: "AI와 일하는 방식", en: "Working with AI" },
   summary: {
     ko: "Android·iOS·웹 개발에 Claude Code를 일상적으로 사용하고, 결과물을 서버 코드와 실제 기기 동작으로 검증합니다.",
     en: "I use Claude Code daily for Android, iOS and web development, and verify the results against server code and behavior on real devices.",
   },
   cases: [
-    { ko: "앱 코드만 보고 \"서버 API가 없다\"고 한 분석을, 서버 코드를 확인해 바로잡았습니다.", en: "An analysis based only on app code said \"the server API doesn't exist\". I checked the server code and corrected it." },
-    { ko: "지도 경로를 다듬으면서 실제 정류장까지 빠뜨린 수정을 되돌렸습니다.", en: "I reverted a change that smoothed a map route but also dropped real bus stops." },
+    {
+      label: { ko: "서버 코드 확인", en: "Server code" },
+      text: { ko: "AI는 앱 코드만 보고 \"서버 API가 없다\"고 분석했지만, 서버 코드를 확인해 바로잡았습니다.", en: "The AI concluded from the app code alone that \"the server API doesn't exist\". I checked the server code and corrected it." },
+    },
+    {
+      label: { ko: "지도 경로", en: "Map route" },
+      text: { ko: "AI가 경로를 다듬으면서 실제 정류장까지 빠뜨려, 그 수정을 되돌렸습니다.", en: "While smoothing a route, the AI also dropped real bus stops, so I reverted the change." },
+    },
+    {
+      label: { ko: "실제 테스트", en: "Real testing" },
+      text: { ko: "AI와 만든 화면 전환이 테스트에서 동작하지 않아, 서버 API의 조회 조건을 확인해 원인을 찾았습니다.", en: "Screen transitions built with the AI failed in testing. I checked the server API's selection rule and found the cause." },
+    },
   ],
 };
 
