@@ -10,8 +10,12 @@ export const profile = {
   name: "Seohyeon Kim",
   nameKo: "김서현",
   role: { ko: "모바일 · 웹 개발자", en: "Mobile & Web Developer" } as L,
+  highlights: [
+    { ko: "한국어 원어민", en: "Native Korean speaker" },
+    { ko: "AI 코드 검증", en: "AI code verification" },
+  ] as L[],
   origin: { ko: "Android 개발로 시작 · 서비스 기획", en: "Started in Android · Service planning" } as L,
-  years: "9+",
+  years: "6+",
   headline: {
     ko: "서비스의 문제를 발견하고,\n**끝까지** 해결하는 개발자.",
     en: "I find what's broken in a service\nand **see it through** to production.",
@@ -47,8 +51,20 @@ export const aboutText: L = {
   ko: "Android 앱 개발로 시작해 iOS, 웹, Supabase 기반 백엔드 개발까지 경험을 넓혀 왔습니다. 결제·교통 서비스를 기획하고 개발하며, 현장에서 안정적으로 사용할 수 있는 제품을 만드는 데 집중합니다.", en: "I started with Android apps and expanded into iOS, web and Supabase-based backend development. I plan and build payment and transportation services, focusing on reliable products for everyday use.",
 };
 
+export const aiWork: { title: L; summary: L; cases: L[] } = {
+  title: { ko: "AI와 일하는 방식", en: "Working with AI" },
+  summary: {
+    ko: "Android·iOS·웹 개발에 Claude Code를 일상적으로 사용하고, 결과물을 서버 코드와 실제 기기 동작으로 검증합니다.",
+    en: "I use Claude Code daily for Android, iOS and web development, and verify the results against server code and behavior on real devices.",
+  },
+  cases: [
+    { ko: "앱 코드만 보고 \"서버 API가 없다\"고 한 분석을, 서버 코드를 확인해 바로잡았습니다.", en: "An analysis based only on app code said \"the server API doesn't exist\". I checked the server code and corrected it." },
+    { ko: "지도 경로를 다듬으면서 실제 정류장까지 빠뜨린 수정을 되돌렸습니다.", en: "I reverted a change that smoothed a map route but also dropped real bus stops." },
+  ],
+};
+
 export const stats = [
-  { value: 9, suffix: "+", label: { ko: "년 개발 경력", en: "Years of experience" } as L },
+  { value: 6, suffix: "+", label: { ko: "년 개발 경력", en: "Years of experience" } as L },
   { value: 0, suffix: "", live: "projects", label: { ko: "프로젝트", en: "Projects" } as L },
   { text: "Android", label: { ko: "주력 플랫폼", en: "Main platform" } as L },
   { text: "Mobility · Payment", label: { ko: "도메인 경험", en: "Domain experience" } as L },
@@ -553,10 +569,10 @@ export const apps: { name: string; image: string; desc: L; where: string; device
   { name: "LoveKkun", image: "lovekkun.jpg", desc: { ko: "소개팅 커뮤니티 플랫폼", en: "Blind-date community platform" }, where: "Neoapp" },
 ];
 
-export const education = [
-  { period: "2020 — 2023", school: { ko: "숙명여자대학교 경영전문대학원", en: "Sookmyung Women's University" } as L, degree: "MBA" },
-  { period: "2018 — 2020", school: { ko: "고려사이버대학교", en: "Korea Cyber University" } as L, degree: "Bachelor's" },
-  { period: "2016 — 2018", school: { ko: "유한대학교", en: "Yuhan University" } as L, degree: "Associate's" },
+export const education: { period: string; school: L; degree: L; gpa?: string }[] = [
+  { period: "2020 — 2023", school: { ko: "숙명여자대학교 경영전문대학원", en: "Sookmyung Women's University" }, degree: { ko: "MBA, AI Convergence Business (Healthcare & Hospitality)", en: "MBA, AI Convergence Business (Healthcare & Hospitality)" }, gpa: "3.8/4.5" },
+  { period: "2018 — 2020", school: { ko: "고려사이버대학교", en: "Korea Cyber University" }, degree: { ko: "컴퓨터공학 학사", en: "Bachelor's, Computer Engineering" }, gpa: "4.0/4.5" },
+  { period: "2016 — 2018", school: { ko: "유한대학", en: "Yuhan University" }, degree: { ko: "전문학사, ICT Convergence Smart Communication", en: "Associate's, ICT Convergence Smart Communication" } },
 ];
 
 // 회사 경력과 별도로 보여주는 프리랜서 작업

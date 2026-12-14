@@ -16,10 +16,17 @@ export default function Hero() {
       <motion.p
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        className="mb-4 flex justify-between text-sm text-muted"
+        className="mb-4 flex justify-between gap-4 text-sm text-muted"
       >
-        <span>{t(profile.role)}</span>
-        <span>
+        <span className="flex flex-col gap-x-2 gap-y-1 sm:flex-row sm:flex-wrap">
+          {[profile.role, ...profile.highlights].map((item, i) => (
+            <span key={item.en} className="whitespace-nowrap">
+              {i > 0 && <span aria-hidden className="mr-2 hidden sm:inline">·</span>}
+              {t(item)}
+            </span>
+          ))}
+        </span>
+        <span className="shrink-0">
           {profile.years} {t({ ko: "년 경력", en: "years" })}
         </span>
       </motion.p>

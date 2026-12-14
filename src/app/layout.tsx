@@ -14,7 +14,7 @@ const jetbrains = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jetbrai
 export const metadata: Metadata = {
   metadataBase: new URL("https://s1008h97.github.io/Portfolio/"),
   title: "Seohyeon Kim — Mobile & Web Developer",
-  description: "9+ years building Android, iOS and web products. NFC, payments, Supabase, and product planning.",
+  description: "6+ years building Android, iOS and web products. NFC, payments, Supabase, and product planning.",
   openGraph: {
     type: "website",
     url: "https://s1008h97.github.io/Portfolio/",

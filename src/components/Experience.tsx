@@ -63,7 +63,11 @@ export default function Experience() {
             {education.map((e) => (
               <li key={e.period} className="flex justify-between gap-4 border-b border-line py-3">
                 <span>
-                  {t(e.school)} <span className="text-muted">· {e.degree}</span>
+                  {t(e.school)}
+                  <span className="mt-1 block text-sm text-muted">
+                    {t(e.degree)}
+                    {e.gpa && ` · ${e.gpa}`}
+                  </span>
                 </span>
                 <span className="shrink-0 text-sm text-muted">{e.period}</span>
               </li>

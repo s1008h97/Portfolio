@@ -21,7 +21,7 @@ export default function Section({
     <section id={id} className={tones[tone]}>
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-24 md:grid-cols-[11rem_1fr] md:gap-12 md:py-36">
         <Reveal>
-          <h2 className="font-serif text-2xl italic md:sticky md:top-24 md:text-3xl">{label}</h2>
+          <h2 className="break-keep font-serif text-2xl italic md:sticky md:top-24 md:text-3xl">{label}</h2>
         </Reveal>
         <div>{children}</div>
       </div>

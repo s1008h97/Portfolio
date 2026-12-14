@@ -1,5 +1,6 @@
 import Hero from "@/components/Hero";
 import About from "@/components/About";
+import AiWork from "@/components/AiWork";
 import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import Apps from "@/components/Apps";
@@ -13,6 +14,7 @@ export default function Home() {
     <>
       <Hero />
       <About />
+      <AiWork />
       <Experience />
       <Projects />
       <Apps />
